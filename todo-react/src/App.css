@@ -1,0 +1,47 @@
+.App {
+  text-align: center;
+  width: 700px;
+  height: 500px;
+  margin-top: 40px;
+}
+.text-input {
+  width: 100%;
+  height: 32px;
+  font-size: 24px;
+}
+.add {
+  padding: 6px 12px;
+  border: 1px solid white;
+  cursor: pointer;
+}
+.task-container {
+  background: cyan;
+  margin-top: 24px;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+.task {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  height: 50px;
+  align-items: center;
+}
+h1 {
+  width: 70%;
+  height: 90%;
+  margin: 0px;
+}
+.check {
+  width: 10%;
+  height: 90%;
+}
+.delete {
+  width: 10%;
+  height: 90%;
+}
